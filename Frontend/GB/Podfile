@@ -1,0 +1,8 @@
+platform :ios, '15.0'
+
+target 'GB' do
+  use_frameworks!
+
+  # Pods for GB
+  pod 'TensorFlowLiteSwift', '2.14.0'
+end
